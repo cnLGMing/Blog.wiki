@@ -1,1 +1,0 @@
-# [Kotlin](https://github.com/cnLGMing/Blog/issues?q=is%3Aopen+is%3Aissue+label%3AKotlin)
