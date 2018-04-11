@@ -7,5 +7,6 @@
 ### JavaScript
 ### React
 ### 开发小常识
+- [Alpha、Beta、RC、GA等版本的区别](https://github.com/cnLGMing/Blog/wiki/Alpha%E3%80%81Beta%E3%80%81RC%E3%80%81GA%E7%AD%89%E7%89%88%E6%9C%AC%E7%9A%84%E5%8C%BA%E5%88%AB)
 ### 面试经历
 ### 提高效率
